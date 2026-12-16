@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Nexa</string>
+    <string name="accessibility_service_desc">Allows Nexa to read active screen context, scroll YouTube/Instagram, and tap Call or Send in WhatsApp and Telegram on your command.</string>
+</resources>
